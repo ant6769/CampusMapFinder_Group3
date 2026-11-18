@@ -1,0 +1,15 @@
+St. La Salle Hall|Velasco Hall
+St. La Salle Hall|St. Joseph Hall
+St. La Salle Hall|Henry Sy Sr. Hall
+Henry Sy Sr. Hall|Andrew Gonzalez Hall
+Henry Sy Sr. Hall|Gokongwei Hall
+Henry Sy Sr. Hall|Agno Food Court
+Andrew Gonzalez Hall|Yuchengco Hall
+Andrew Gonzalez Hall|Razon Sports Center
+Gokongwei Hall|Science and Technology Research Center
+Gokongwei Hall|Yuchengco Hall
+Velasco Hall|St. Mutien Marie Hall
+St. Joseph Hall|St. Mutien Marie Hall
+St. Mutien Marie Hall|Agno Food Court
+Agno Food Court|University Student Union Building
+Razon Sports Center|University Student Union Building
