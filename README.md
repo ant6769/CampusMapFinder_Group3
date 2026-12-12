@@ -50,5 +50,5 @@ Requires Java JDK 8 or newer. No external libraries.
 ## Group Members
 
 - Anthony Aquino
-- Cassandra Denise MAzo
+- Cassandra Denise Mazo
 - Mar Benedict Tanglao
