@@ -1,22 +1,23 @@
-Br. John Hall|St. La Salle Hall|22
-St. La Salle Hall|Br. Connon Hall|29
+Br. John Hall|St. La Salle Hall|25
+St. La Salle Hall|Br. Connon Hall|30
 Br. Connon Hall|Don Enrique Yuchengco Hall|30
-Don Enrique Yuchengco Hall|St. La Salle Hall|22
-Don Enrique Yuchengco Hall|St. Joseph Hall|55
-Faculty Center|St. Joseph Hall|21
+Don Enrique Yuchengco Hall|St. La Salle Hall|20
+Don Enrique Yuchengco Hall|St. Joseph Hall|50
+Faculty Center|St. Joseph Hall|20
 Faculty Center|Br. William Hall|35
 St. Joseph Hall|Henry Sy Sr. Hall|50
 St. Joseph Hall|St. Miguel Hall|25
 Henry Sy Sr. Hall|Br. Bloemen Hall|30
 Henry Sy Sr. Hall|Velasco Hall|15
-Henry Sy Sr. Hall|St. La Salle Hall|25
+Henry Sy Sr. Hall|St. La Salle Hall|30
 Br. Bloemen Hall|Velasco Hall|35
 Br. Bloemen Hall|St. Miguel Hall|30
 Velasco Hall|St. Miguel Hall|65
 St. Miguel Hall|St. Mutien Marie Hall|15
 St. Miguel Hall|Gokongwei Hall|35
-Science and Technology Research Center (STRC)|Gokongwei Hall|64
-Science and Technology Research Center (STRC)|Enrique Razon Sports Center|75
-Science and Technology Research Center (STRC)|Br. Andrew Gonzalez Hall|63
+Science and Technology Research Center (STRC)|Gokongwei Hall|65
+Science and Technology Research Center (STRC)|Enrique Razon Sports Center|70
+Science and Technology Research Center (STRC)|Br. Andrew Gonzalez Hall|60
 Enrique Razon Sports Center|Br. Andrew Gonzalez Hall|50
-Gokongwei Hall|Br. Andrew Gonzalez Hall|120
+Gokongwei Hall|Br. Andrew Gonzalez Hall|115
+St. Joseph Hall|St. Mutien Marie Hall|35
