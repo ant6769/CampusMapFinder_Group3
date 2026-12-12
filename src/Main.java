@@ -186,13 +186,22 @@ class Menu {
             System.out.println("Error: start and destination cannot be the same.");
             return;
         }
-        IntList result = PathFinder.dijkstra(graph, start, end);
-        if (result == null) {
+        IntList bfsPath = PathFinder.bfs(graph, start, end);
+        IntList dijkstraPath = PathFinder.dijkstra(graph, start, end);
+        if (bfsPath == null || dijkstraPath == null) {
             System.out.println("No route exists.");
             return;
         }
-        int total = 0;
         System.out.println();
+        System.out.println("BFS (fewest paths):");
+        printRoute(bfsPath);
+        System.out.println();
+        System.out.println("Dijkstra (shortest distance):");
+        printRoute(dijkstraPath);
+    }
+
+    private void printRoute(IntList result) {
+        int total = 0;
         System.out.println("Route - " + (result.size() - 1) + " paths:");
         for (int i = 0; i < result.size(); i++) {
             if (i == 0) {
@@ -356,6 +365,41 @@ class CampusGraph {
 
 
 class PathFinder {
+
+    public static IntList bfs(CampusGraph graph, int src, int dest) {
+        int n = graph.placeCount();
+        int[] prev = new int[n];
+        boolean[] seen = new boolean[n];
+        for (int i = 0; i < n; i++) {
+            prev[i] = -1;
+        }
+        IntQueue queue = new IntQueue(n);
+        seen[src] = true;
+        queue.enqueue(src);
+        while (!queue.isEmpty()) {
+            int curr = queue.dequeue();
+            if (curr == dest) {
+                break;
+            }
+            IntList next = graph.getNeighbors(curr);
+            for (int j = 0; j < next.size(); j++) {
+                int v = next.get(j);
+                if (!seen[v]) {
+                    seen[v] = true;
+                    prev[v] = curr;
+                    queue.enqueue(v);
+                }
+            }
+        }
+        if (!seen[dest]) {
+            return null;
+        }
+        IntList rev = new IntList();
+        for (int at = dest; at != -1; at = prev[at]) {
+            rev.add(at);
+        }
+        return rev.flip();
+    }
 
     public static IntList dijkstra(CampusGraph graph, int src, int dest) {
         int n = graph.placeCount();
@@ -550,6 +594,48 @@ class IntList {
             bigger[i] = arr[i];
         }
         arr = bigger;
+    }
+}
+
+
+class IntQueue {
+    private int[] buf;
+    private int head;
+    private int cnt;
+
+    public IntQueue(int capacity) {
+        buf = new int[Math.max(capacity, 1)];
+        head = 0;
+        cnt = 0;
+    }
+
+    public void enqueue(int value) {
+        if (cnt == buf.length) {
+            expand();
+        }
+        int tail = (head + cnt) % buf.length;
+        buf[tail] = value;
+        cnt++;
+    }
+
+    public int dequeue() {
+        int value = buf[head];
+        head = (head + 1) % buf.length;
+        cnt--;
+        return value;
+    }
+
+    public boolean isEmpty() {
+        return cnt == 0;
+    }
+
+    private void expand() {
+        int[] bigger = new int[buf.length * 2];
+        for (int i = 0; i < cnt; i++) {
+            bigger[i] = buf[(head + i) % buf.length];
+        }
+        buf = bigger;
+        head = 0;
     }
 }
 
